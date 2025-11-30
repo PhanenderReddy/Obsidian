@@ -1,0 +1,42 @@
+{
+  "name": "obsidian-trading",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@aptos-labs/ts-sdk": "^5.1.5",
+    "@supabase/supabase-js": "^2.86.0",
+    "ajv": "^8.17.1",
+    "aptos": "^1.22.1",
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.30.2",
+    "react-scripts": "5.0.1",
+    "recharts": "^2.10.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "setup:smart-contract": "node -e \"const fs = require('fs'); console.log('📋 Smart contract transactions table setup:'); console.log('Run the SQL from setup_smart_contract_transactions.sql in your Supabase dashboard');\"",
+    "create:sample-data": "node create_sample_leaderboard_data.js"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

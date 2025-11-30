@@ -1,0 +1,135 @@
+/* Trading Rules Status Styles */
+.trading-rules-status {
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.rule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 12px;
+  min-height: 24px;
+}
+
+.rule-label {
+  color: #8b949e;
+  font-weight: 500;
+  flex: 1;
+  text-align: left;
+}
+
+.rule-value {
+  color: #58a6ff;
+  font-weight: 600;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.rule-progress {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(88, 166, 255, 0.1);
+  color: #58a6ff;
+  font-weight: 600;
+}
+
+.rule-progress.reached {
+  background: rgba(63, 185, 80, 0.2);
+  color: #3fb950;
+}
+
+.rule-progress.danger {
+  background: rgba(248, 81, 73, 0.2);
+  color: #f85149;
+}
+
+/* Violations Alert */
+.violations-alert {
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(248, 81, 73, 0.1);
+  border: 1px solid rgba(248, 81, 73, 0.3);
+  border-radius: 8px;
+  color: #f85149;
+  font-size: 12px;
+}
+
+.violations-alert strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.violations-alert ul {
+  margin: 0;
+  padding-left: 15px;
+}
+
+.violations-alert li {
+  margin-bottom: 2px;
+}
+
+/* Disabled order button */
+.place-order-btn.disabled {
+  background: #373e47;
+  color: #8b949e;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.place-order-btn.disabled:hover {
+  background: #373e47;
+  transform: none;
+}
+
+/* Enhanced Position Display */
+.position-explanation {
+  margin-bottom: 8px;
+  padding: 4px 8px;
+  background: rgba(88, 166, 255, 0.1);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.position-explanation small {
+  color: #58a6ff;
+  font-weight: 600;
+}
+
+.price-up {
+  color: #3fb950 !important;
+  font-weight: 600;
+}
+
+.price-down {
+  color: #f85149 !important;
+  font-weight: 600;
+}
+
+.result {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.result.profit {
+  color: #3fb950;
+}
+
+.result.loss {
+  color: #f85149;
+}
+
+.side.buy {
+  background: rgba(63, 185, 80, 0.2);
+  color: #3fb950;
+}
+
+.side.sell {
+  background: rgba(248, 81, 73, 0.2);
+  color: #f85149;
+}

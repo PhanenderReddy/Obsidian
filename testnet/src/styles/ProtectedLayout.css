@@ -1,0 +1,14 @@
+.protected-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #0f1724;
+}
+.protected-layout .protected-content {
+  flex: 1;
+  padding: 20px 24px;
+}
+
+/* ensure pages within protected-content take full height */
+.protected-content > * {
+  min-height: 100vh;
+}

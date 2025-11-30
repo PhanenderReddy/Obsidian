@@ -1,0 +1,7 @@
+/node_modules
+.env
+/dist
+./testnet/node_modules
+./testnet/.env
+./*.md
+*.md

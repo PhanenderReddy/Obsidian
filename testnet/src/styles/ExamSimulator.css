@@ -1,0 +1,423 @@
+.exam-simulator {
+  min-height: 100vh;
+  background-color: #0f0f1e;
+  padding: 20px;
+}
+
+.simulator-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.phases-selector {
+  margin-bottom: 60px;
+}
+
+.phases-selector h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.phases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.phase-card {
+  background: linear-gradient(135deg, rgba(30, 30, 50, 0.8) 0%, rgba(20, 20, 40, 0.8) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.phase-card:hover {
+  border-color: rgba(102, 126, 234, 0.3);
+  background: linear-gradient(135deg, rgba(40, 40, 60, 0.9) 0%, rgba(30, 30, 50, 0.9) 100%);
+}
+
+.phase-card.active {
+  border-color: rgba(102, 126, 234, 0.8);
+  background: linear-gradient(135deg, rgba(50, 40, 70, 0.9) 0%, rgba(40, 30, 60, 0.9) 100%);
+  box-shadow: 0 0 30px rgba(102, 126, 234, 0.3);
+}
+
+.phase-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.phase-requirement {
+  font-size: 16px;
+  color: #667eea;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.phase-loss {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+}
+
+.phase-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #10b981;
+}
+
+.exam-active {
+  background: linear-gradient(135deg, rgba(30, 30, 50, 0.8) 0%, rgba(20, 20, 40, 0.8) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.exam-info h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.exam-stats {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.stat .positive {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.stat .negative {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.end-exam-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.end-exam-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.exam-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.requirements {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.requirements h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.requirement {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.requirement:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.requirement-check {
+  flex-shrink: 0;
+}
+
+.requirement-check svg {
+  color: #f59e0b;
+}
+
+.requirement.met .requirement-check svg {
+  color: #10b981;
+}
+
+.requirement-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.requirement-progress {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.trading-controls {
+  display: flex;
+  gap: 15px;
+}
+
+.trade-btn {
+  flex: 1;
+  padding: 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.trade-btn.buy-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #fff;
+}
+
+.trade-btn.buy-btn:hover {
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+  transform: translateY(-2px);
+}
+
+.trade-btn.sell-btn {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #fff;
+}
+
+.trade-btn.sell-btn:hover {
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.3);
+  transform: translateY(-2px);
+}
+
+.trades-history {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.trades-history h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.trades-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.trade-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+}
+
+.trade-item.win .trade-amount {
+  color: #10b981;
+}
+
+.trade-item.loss .trade-amount {
+  color: #ef4444;
+}
+
+.trade-direction {
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+  min-width: 50px;
+}
+
+.trade-amount {
+  font-weight: 700;
+}
+
+.trade-time {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+}
+
+.no-trades {
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  padding: 20px;
+}
+
+.exam-passed {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, rgba(30, 30, 50, 0.95) 0%, rgba(20, 20, 40, 0.95) 100%);
+  border: 2px solid rgba(16, 185, 129, 0.5);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  z-index: 1000;
+  max-width: 400px;
+  box-shadow: 0 20px 60px rgba(16, 185, 129, 0.3);
+}
+
+.exam-passed svg {
+  color: #10b981;
+  margin-bottom: 20px;
+}
+
+.exam-passed h3 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.exam-passed p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.exam-passed button {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exam-passed button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+}
+
+.exam-ready {
+  background: linear-gradient(135deg, rgba(30, 30, 50, 0.8) 0%, rgba(20, 20, 40, 0.8) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.ready-content h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+.requirement-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.requirement-details p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.requirement-details strong {
+  color: #667eea;
+}
+
+.start-exam-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border: none;
+  padding: 16px 50px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-exam-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .phases-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exam-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .phase-card {
+    padding: 15px;
+  }
+
+  .phase-name {
+    font-size: 18px;
+  }
+
+  .exam-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .exam-stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .trading-controls {
+    flex-direction: column;
+  }
+}

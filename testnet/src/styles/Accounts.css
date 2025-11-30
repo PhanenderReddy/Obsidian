@@ -1,0 +1,446 @@
+.accounts-page {
+  min-height: 100vh;
+  background: #0f1724;
+  color: #cbd5e1;
+}
+.accounts-container {
+  max-width: 1400px;
+  margin: 24px auto;
+  display: flex;
+  gap: 24px;
+  padding: 0 20px;
+}
+.accounts-list {
+  width: 360px;
+  background: transparent;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-right: 1px solid rgba(255,255,255,0.02);
+}
+.accounts-greeting {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  font-weight: 700;
+}
+.accounts-greeting h2 { font-size: 28px; margin:0; }
+.buy-challenge {
+  background: linear-gradient(90deg,#2b39ff,#4250ff);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+.filters select {
+  width: calc(33% - 8px);
+  margin-right: 8px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #0b1220;
+  color: #cbd5e1;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+.filters { display:flex; gap:8px; align-items:center; }
+.no-accounts {
+  margin-top: 40px;
+  text-align: center;
+  opacity: 0.85;
+}
+.no-icon { font-size: 28px; margin-bottom: 8px; }
+
+.accounts-view {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+.empty-card {
+  width: 520px;
+  background: rgba(255,255,255,0.02);
+  border-radius: 12px;
+  padding: 40px 36px;
+  text-align: center;
+  box-shadow: 0 6px 30px rgba(2,6,23,0.6) inset;
+  border: 1px solid rgba(255,255,255,0.02);
+}
+.empty-icon { font-size: 36px; margin-bottom: 12px; }
+.empty-card h3 { margin-top: 6px; margin-bottom: 10px; }
+.empty-card p { color: rgba(255,255,255,0.65); }
+.buy-cta { margin-top: 20px; }
+.buy-cta p { margin-bottom: 12px; color: rgba(255,255,255,0.6); }
+.buy-challenge-cta {
+  margin-top: 4px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#2b39ff,#4250ff);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+}
+
+/* Notification Styles */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  z-index: 1000;
+  animation: slideIn 0.3s ease;
+}
+
+.notification.success {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.notification.warning {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.notification.error {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.notification.info {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Challenge List Styles */
+.challenge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.challenge-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.challenge-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.challenge-item.active {
+  background: rgba(43, 57, 255, 0.1);
+  border-color: rgba(43, 57, 255, 0.3);
+}
+
+.challenge-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.challenge-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+}
+
+.challenge-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.challenge-info .price {
+  font-weight: 600;
+  color: #10b981;
+  margin: 0;
+}
+
+.challenge-info .date {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+.challenge-progress {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.progress-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.progress-item span:first-child {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.progress-item span:last-child {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.progress-item .profit {
+  color: #10b981;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-size: 14px;
+}
+
+.challenge-item:hover .delete-btn {
+  opacity: 1;
+}
+
+.delete-btn:hover {
+  color: #ef4444;
+}
+
+/* Challenge Details Styles */
+.challenge-details {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6) inset;
+}
+
+.challenge-header-details {
+  margin-bottom: 32px;
+}
+
+.challenge-header-details h2 {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.challenge-meta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.purchase-date, .tx-hash {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.tx-hash {
+  cursor: pointer;
+  font-family: monospace;
+}
+
+.challenge-stats {
+  margin-bottom: 32px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-card h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+}
+
+.stat-card .stat-value {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.stat-value.profit {
+  color: #10b981;
+}
+
+.stat-value.drawdown {
+  color: #ef4444;
+}
+
+.stat-value.equity {
+  color: #3b82f6;
+}
+
+.challenge-requirements {
+  margin-bottom: 32px;
+}
+
+.challenge-requirements h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.requirements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.requirement {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.requirement .label {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.requirement .value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.requirement .value.phase {
+  color: #3b82f6;
+}
+
+.challenge-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.action-btn.primary {
+  background: linear-gradient(90deg, #2b39ff, #4250ff);
+  border: none;
+}
+
+.action-btn.primary:hover {
+  background: linear-gradient(90deg, #4250ff, #5461ff);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .accounts-container {
+    flex-direction: column;
+  }
+  
+  .accounts-list {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.02);
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .requirements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .requirements-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .challenge-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .challenge-actions {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    width: 100%;
+  }
+}
